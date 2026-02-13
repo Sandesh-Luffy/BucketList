@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="razer_green">#44D62C</color>
+    <color name="razer_green_dark">#2AA31A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#4A4A4A</color>
+</resources>
